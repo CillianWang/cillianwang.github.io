@@ -16,15 +16,6 @@
   <script src="content-data.js?v=20261102-profile" defer></script>
   <script src="site.js?v=20261102-profile" defer></script>
   <title>Cillian Wang</title>
-  <style>
-    .aeb-demo { margin: 20px 0 30px; }
-    .aeb-demo a { display:grid; grid-template-columns:1.2fr 1fr; align-items:center; gap:26px; border-block:1px solid var(--line); padding:20px 0; }
-    .aeb-demo img { width:100%;height:auto;display:block;border-radius:4px; }
-    .aeb-demo h3 { font-size:17px;font-weight:400;color:#b4d4cf; }
-    .aeb-demo p { font-size:14px;color:var(--fg);margin:10px 0 15px; }
-    .aeb-demo span { font-size:13px; }
-    @media (max-width:600px) { .aeb-demo a {grid-template-columns:1fr; gap:12px} .aeb-demo p {margin:6px 0 10px} }
-  </style>
 </head>
 <body>
   <a class="skip-link" href="#work-title">跳到作品</a>
@@ -39,12 +30,6 @@
     </header>
     <section class="work" aria-labelledby="work-title">
       <h2 id="work-title">闭环仿真</h2>
-      <article class="aeb-demo">
-        <a href="aeb/" aria-label="打开 AEB 试验场交互回放">
-          <img src="aeb/CROSS-thumb.jpg" alt="阴天下的路口横穿车靶" width="768" height="432">
-          <div><h3>AEB 试验场</h3><p>静止车靶、前车制动、车辆与行人横穿。切换前视相机，逐帧查看制动点头和两秒预测轨迹。</p><span>打开交互回放 ↗</span></div>
-        </a>
-      </article>
       <div class="demos" id="demos" aria-live="polite"><p class="loading">Loading demos…</p></div>
       <noscript><p><a href="media/vslam.mp4">VLN 仿真 · vslam建图+导航</a></p><p><a href="media/vla.mp4">VLA 仿真 · 橙子抓取回放</a></p><p><a href="media/gaussian4d.mp4">4D 高斯重建 · 同向车辆移除</a></p></noscript>
     </section>
@@ -57,6 +42,10 @@
         <figure class="selection-video" id="video-03"><figcaption>评测界面</figcaption><video controls playsinline preload="metadata" aria-label="评测界面"><source src="details/media/evaluation-full-h264.mp4#t=3" type="video/mp4"></video></figure>
         <figure class="selection-video" id="video-11"><figcaption>园区驾驶仿真</figcaption><video controls playsinline preload="none" poster="details/images/ef4f08b6c56ff8d304.jpg" aria-label="园区驾驶仿真"><source src="details/media/campus-r5-720p.mp4" type="video/mp4"></video></figure>
         <figure class="selection-video" id="video-monitor"><figcaption>系统状态监控</figcaption><video controls playsinline preload="none" poster="details/images/c415f8478ed1eb33dc.webp" aria-label="系统状态监控"><source src="details/media/monitor-demo-h264.mp4" type="video/mp4"></video></figure>
+        <figure class="selection-video" id="video-aeb">
+          <figcaption>AEB 试验场仿真</figcaption>
+          <video controls playsinline preload="none" poster="media/aeb.jpg" aria-label="AEB 试验场仿真"><source src="media/aeb.mp4" type="video/mp4"></video>
+        </figure>
       </div>
     </section>
     <section class="video-selection" id="wan22-showcase" aria-labelledby="wan22-title">
